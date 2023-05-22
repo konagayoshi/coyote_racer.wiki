@@ -3,6 +3,6 @@ Welcome to the coyote_racer wiki!
 
 Link:
 
-[Plan](Schedule)
+[Schedule](Schedule)
 
 [Hardware](Hardware)
