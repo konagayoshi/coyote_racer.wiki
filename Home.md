@@ -6,3 +6,5 @@ Link:
 [Schedule](Schedule)
 
 [Hardware](Hardware)
+
+[Software](Software)
