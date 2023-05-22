@@ -8,3 +8,5 @@ Link:
 [Hardware](Hardware)
 
 [Software](Software)
+
+[FAQ](FAQ)
