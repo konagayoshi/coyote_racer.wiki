@@ -19,6 +19,10 @@ export OPENCV_EXTRA_MODULES_PATH='/home/konagayoshi/opencv/opencv_contrib/module
 export BUILD_DOCS='/home/konagayoshi'
 export BUILD_EXAMPLES='/home/konagayoshi'
 
+export OPENCV_EXTRA_MODULES_PATH='/home/konagayoshi/opencv/opencv_contrib/modules'
+export BUILD_DOCS='/home/konagayoshi'
+export BUILD_EXAMPLES='/home/konagayoshi'
+
 
 
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_JASTER=OFF ..
