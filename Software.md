@@ -2,7 +2,7 @@
 
 OpenCVのインストールメモ
 
- sudo apt-get install python-dev libatlas-base-dev libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-22-dev
+ sudo apt-get install python3-dev lpython2-dev ibatlas-base-dev libtbb2 libtbb-dev libjpeg-dev libpng-dev libtiff-dev libdc1394-22-dev
 
 E: パッケージ 'python-numpy' にはインストール候補がありません
 libatlas-base-dev
@@ -16,10 +16,7 @@ E: 問題を解決することができません。壊れた変更禁止パッ�
 -D WITH_JASPER=OFF
 
 export OPENCV_EXTRA_MODULES_PATH='/home/konagayoshi/opencv/opencv_contrib/modules'
-export OPENCV_EXTRA_MODULES_PATH='/home/konagayoshi/opencv/opencv_contrib/modules'
 export BUILD_DOCS='/home/konagayoshi'
 export BUILD_EXAMPLES='/home/konagayoshi'
-export BUILD_DOCS='/home/konagayoshi'
-
 
 cmake -D CMAKE_BUILD_TYPE=Release -D CMAKE_INSTALL_PREFIX=/usr/local -D WITH_JASTER=OFF ..
